@@ -1,0 +1,14 @@
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\bin\Debug\net8.0\AZMPA-201.exe
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\bin\Debug\net8.0\AZMPA-201.deps.json
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\bin\Debug\net8.0\AZMPA-201.runtimeconfig.json
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\bin\Debug\net8.0\AZMPA-201.dll
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\bin\Debug\net8.0\AZMPA-201.pdb
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.AssemblyInfoInputs.cache
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.AssemblyInfo.cs
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.csproj.CoreCompileInputs.cache
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.dll
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\refint\AZMPA-201.dll
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.pdb
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.genruntimeconfig.cache
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\ref\AZMPA-201.dll

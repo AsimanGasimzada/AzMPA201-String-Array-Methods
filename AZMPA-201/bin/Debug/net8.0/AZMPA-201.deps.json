@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AZMPA-201/1.0.0": {
+        "runtime": {
+          "AZMPA-201.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AZMPA-201/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
