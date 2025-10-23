@@ -7,96 +7,76 @@ namespace AZMPA_201
     {
         static void Main(string[] args)
         {
+            string text = "Bu custom contains methodudur";
 
-            Person person1 = new("Asiman", "Gasimzada", 22);
-            Person person2 = new("Renat", "Gasimli", 28);
-            Person person3 = new("Mehemmed", "Memmedov", 16);
+            Console.WriteLine(text.Contains("CU"));
+            Console.WriteLine(CustomContains(text, "CUDSAKJDSAKJDSANJDSAKJd"));
 
-            Person[] people = [person1, person2, person3];
+            //Console.WriteLine(CustomSubstring(text, 0, 4));
 
-            int[] numbers = [1, 2, 3, 4, 5];
-
-            //bool result = numbers.Any(number => number > 56);
-            //bool result = numbers.All(number => number > 0);
-
-            double average = people.Average(x => x.Age);
-
-            Console.WriteLine(average);
-
-            //Console.WriteLine(result);
+        }
 
 
-            Person[] acceptedPeople = people.Where(person => person.Age > 18).ToArray();
+        static string CustomSubstring(string text, int index, int count)
+        {
+            string newText = "";
 
-            foreach (var item in acceptedPeople)
+            for (int i = index; i < index + count; i++)
             {
-                Console.WriteLine($"{item.Name} {item.Surname} Welcome!");
+                newText += text[i];
             }
 
-            //foreach (Person person in people)
-            //{
-            //    if (person.Age > 18)
-            //    {
-            //        Console.WriteLine(person.Name + " Welcome");
-            //    }
-            //}
-
-
-            //string text = "Asiman,Ehmed.Renat-Seyidaga ";
-
-            //string[] names = text.Split(',', '.', '-');
-            ////string[] names = text.Split("backend");
-            //string newText = string.Join(", ", names);
-
-            //Console.WriteLine(newText);
-
-            //foreach (var name in names)
-            //{
-            //    Console.WriteLine(name);
-            //}
-
-            //Console.WriteLine(name.Replace("man","m"));
-            //Console.WriteLine(name.Contains('a'));
-
-            //Console.WriteLine(name.Insert(name.Length, " Gasimzada"));
-
-
-            //Console.WriteLine(name.Substring(2,3));
-
-            //Console.WriteLine(name.IndexOf('2'));
-            //Console.WriteLine(name.LastIndexOf("an"));
-
-
-            //Console.WriteLine(name.Trim('-'));
-            //Console.WriteLine(name.TrimEnd('-'));
-            //Console.WriteLine(name.TrimStart('-'));
-
-            //string sentence = "1Bu bir CumlEDIR.";
-
-            //string newSentence = CapitalizeSentence(sentence);
-            //Console.WriteLine(newSentence);
-
-            //char element = 'A';
-
-            //if (element >= 65 && element <= 90)
-            //{
-            //    Console.WriteLine("this is upper case");
-            //}
-            //https://www.ascii-code.com/
-            //Bu bir CumlEDIR.=> Bu bir cumledir.
-
-            //char element = IntToChar(87);
-            //Console.WriteLine(element);
-
-            //string result = IntToString(65, 66, 67, 68);
-            //Console.WriteLine(result);
-
-            //string name = "a=B2T^&T&^y^&";
-
-            //Console.WriteLine(name.ToUpper());
-            //string newName = ToUpperText(name);
-            //Console.WriteLine(newName);
+            return newText;
         }
+
+
+        static bool CustomContains(string text, string search)
+        {
+            for (int i = 0; i < text.Length - search.Length; i++)
+            {
+                string newText = CustomSubstring(text, i, search.Length);
+
+                if (ToLower(newText) == ToLower(search))
+                    return true;
+            }
+
+            return false;
+        }
+        static bool CustomContains(string text, char element)
+        {
+            foreach (char c in text)
+            {
+                if (ToLower(c) == ToLower(element))
+                    return true;
+            }
+
+
+            return false;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
         static string ToUpperText(string text)
@@ -188,6 +168,18 @@ namespace AZMPA_201
             return newSentence;
         }
 
+
+        static string ToLower(string text)
+        {
+            string newText = "";
+
+            foreach (var element in text)
+            {
+                newText += ToLower(element);
+            }
+
+            return newText;
+        }
 
         static char ToLower(char c)
         {

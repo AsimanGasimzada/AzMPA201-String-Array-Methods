@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AZMPA-201")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25a1056cbd2bc483e9cc2be9e225a6a8af6bb3cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("AZMPA-201")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AZMPA-201")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

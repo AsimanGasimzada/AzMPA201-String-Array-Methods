@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Asiman\\source\\repos\\AZMPA-201\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{348AD791-6661-46B0-8B4C-1C325639800F}|AZMPA-201\\AZMPA-201.csproj|c:\\users\\asiman\\source\\repos\\azmpa-201\\azmpa-201\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{348AD791-6661-46B0-8B4C-1C325639800F}|AZMPA-201\\AZMPA-201.csproj|solutionrelative:azmpa-201\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A9C32346-A944-7870-52EE-AB93655CD021}|AZMPA-201\\AZMPA-201.csproj|c:\\users\\asiman\\source\\repos\\azmpa-201\\azmpa-201\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C32346-A944-7870-52EE-AB93655CD021}|AZMPA-201\\AZMPA-201.csproj|solutionrelative:azmpa-201\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{348AD791-6661-46B0-8B4C-1C325639800F}|AZMPA-201\\AZMPA-201.csproj|c:\\users\\asiman\\source\\repos\\azmpa-201\\azmpa-201\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{348AD791-6661-46B0-8B4C-1C325639800F}|AZMPA-201\\AZMPA-201.csproj|solutionrelative:azmpa-201\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A9C32346-A944-7870-52EE-AB93655CD021}|AZMPA-201\\AZMPA-201.csproj|c:\\users\\asiman\\source\\repos\\azmpa-201\\azmpa-201\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C32346-A944-7870-52EE-AB93655CD021}|AZMPA-201\\AZMPA-201.csproj|solutionrelative:azmpa-201\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +18,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
             },
             {
               "$type": "Document",
@@ -34,8 +46,7 @@
               "RelativeToolTip": "AZMPA-201\\Person.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T15:22:01.635Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:22:01.635Z"
             },
             {
               "$type": "Document",
@@ -45,7 +56,7 @@
               "RelativeDocumentMoniker": "AZMPA-201\\Program.cs",
               "ToolTip": "C:\\Users\\Asiman\\source\\repos\\AZMPA-201\\AZMPA-201\\Program.cs*",
               "RelativeToolTip": "AZMPA-201\\Program.cs*",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBcAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-22T13:08:36.029Z",
               "EditorCaption": ""

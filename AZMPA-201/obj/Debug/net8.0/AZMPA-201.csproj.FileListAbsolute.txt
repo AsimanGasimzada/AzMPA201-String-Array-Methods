@@ -12,3 +12,4 @@ C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\refint\AZMPA-2
 C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.pdb
 C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.genruntimeconfig.cache
 C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\ref\AZMPA-201.dll
+C:\Users\Asiman\source\repos\AZMPA-201\AZMPA-201\obj\Debug\net8.0\AZMPA-201.sourcelink.json
